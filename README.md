@@ -10,30 +10,21 @@ The platform provides separate experiences for general users, volunteers and adm
 
 Explore the main interfaces of Hope4Paws, covering animal discovery, rescue reporting, adoption management and role-based dashboards.
 
-### 🐾 Animal Listings
-Browse animal profiles and explore available pets for adoption.
+| Animal Listings | Animal Reporting |
+|:---:|:---:|
+| Browse animal profiles and available pets for adoption. | Submit rescue reports with photos and location information. |
+| ![Animal Listings](screenshots/Animal%20Listing%20-%20Hope4Paws.png) | ![Animal Reporting](screenshots/Report%20Animal%20-%20Hope4Paws.png) |
 
-![Animal Listing - Hope4Paws](screenshots/Animal%20Listing%20-%20Hope4Paws.png)
-
-### 📍 Animal Reporting
-Submit animal rescue reports with descriptions, photos and location information.
-
-![Report Animal - Hope4Paws](screenshots/Report%20Animal%20-%20Hope4Paws.png)
-
-### ❤️ Adoption
-Explore animal details and access the adoption application process.
-
-![Adoption - Hope4Paws](screenshots/Adoption%20-%20Hope4Paws.png)
-
-### 🐕 Volunteer Dashboard
-View assigned rescue tasks, completed cases and volunteer activity.
-
-![Volunteer - Hope4Paws](screenshots/Volunteer%20-%20Hope4Paws.png)
+| Adoption | Volunteer Dashboard |
+|:---:|:---:|
+| Explore animal details and access the adoption application process. | View assigned rescue tasks and completed cases. |
+| ![Adoption](screenshots/Adoption%20-%20Hope4Paws.png) | ![Volunteer Dashboard](screenshots/Volunteer%20-%20Hope4Paws.png) |
 
 ### 🛠️ Admin Dashboard
+
 Monitor rescue reports and manage the platform's administrative operations.
 
-![Admin - Hope4Paws](screenshots/Admin%20-%20Hope4Paws.png)
+![Admin Dashboard](screenshots/Admin%20-%20Hope4Paws.png)
 
 ## ✨ Features
 
