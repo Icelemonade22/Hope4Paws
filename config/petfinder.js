@@ -1,5 +1,5 @@
-export const PETFINDER_API_KEY = '3nH4NKvSo2IwfXlINZ5Tcs6npMi0FQOda8r71rxAePBCNf5P2i';
-export const PETFINDER_SECRET = 'In6onIqKjtsAFqyyjHy4Fy6xW6n4HHCDcNbzrWex';
+export const PETFINDER_API_KEY = 'PETFINDER_API_KEY';
+export const PETFINDER_SECRET = 'PETFINDER_SECRET';
 
 // Function to get Petfinder OAuth token
 export const getPetfinderToken = async () => {
