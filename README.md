@@ -208,9 +208,9 @@ Hope4Paws/
 
 ## 📌 Project Status
 
-Hope4Paws is a completed academic and portfolio project demonstrating mobile application development, Firebase integration, role-based workflows, animal reporting, volunteer coordination and adoption management.
+Hope4Paws is a completed academic and portfolio project demonstrating mobile application development, Firebase integration, role-based workflows, animal rescue reporting, volunteer coordination and adoption management.
 
-Some interface elements and notification preferences are demonstrative rather than fully implemented backend features. The project should not be considered production-ready without further security, permission and workflow testing.
+Some interface elements and notification preferences remain demonstrative rather than fully implemented backend features. Further security reviews, permission testing and workflow validation are required before the application can be considered production-ready.
 
 ## 👨‍💻 Author
 
