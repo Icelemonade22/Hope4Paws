@@ -10,7 +10,7 @@ import { getFunctions } from "firebase/functions";
 import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDZ7k_kVitXHka20oyoMMe3XPgRCAXR55k",
+  apiKey: "APIKEY",
   authDomain: "fir-hope4paws.firebaseapp.com",
   projectId: "fir-hope4paws",
   storageBucket: "fir-hope4paws.firebasestorage.app",
